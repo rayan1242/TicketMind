@@ -1,0 +1,6 @@
+# Testing dependencies for Sprint 2 test suite
+# Install with: pip install -r requirements-test.txt
+
+pytest==8.3.5
+pytest-asyncio==0.24.0
+aiosqlite==0.20.0
