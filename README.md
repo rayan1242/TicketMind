@@ -1,4 +1,4 @@
-# Poem.AI (pm copilot)
+# TicketMind (pm copilot)
 
 ## Overview
 TicketMind is an AI-powered meeting intelligence platform that transforms Zoom meeting summaries into actionable, high-quality Jira tickets. It leverages semantic search, project memory, and LLMs to automate ticket generation, deduplication, and assignment, saving project managers and engineering teams hours per sprint.
